@@ -1,0 +1,255 @@
+{
+ "project": "Metropolis Tower",
+ "place": "Praha 10 – Malešice",
+ "floor": {
+  "n": 8,
+  "units": 14,
+  "free": 12,
+  "from": 6141520,
+  "band": [
+   [
+    32.3,
+    54.7
+   ],
+   [
+    45.2,
+    55.3
+   ],
+   [
+    55.8,
+    54.7
+   ],
+   [
+    55.8,
+    58.2
+   ],
+   [
+    45.2,
+    58.9
+   ],
+   [
+    32.3,
+    58.2
+   ]
+  ]
+ },
+ "flats": [
+  {
+   "id": 104,
+   "name": "Byt A 104",
+   "layout": "3+kk",
+   "area": 74.3,
+   "outdoor": 12.7,
+   "price": 11419082,
+   "orientation": [
+    "S",
+    "V"
+   ],
+   "status": "available",
+   "rooms": [
+    {
+     "n": 1,
+     "name": "Obývací pokoj a kuchyňský kout",
+     "area": 25.9
+    },
+    {
+     "n": 2,
+     "name": "Pokoj",
+     "area": 12.7
+    },
+    {
+     "n": 3,
+     "name": "Pokoj",
+     "area": 11.9
+    },
+    {
+     "n": 4,
+     "name": "Koupelna",
+     "area": 4.3
+    },
+    {
+     "n": 5,
+     "name": "Toaleta",
+     "area": 2.3
+    },
+    {
+     "n": 6,
+     "name": "Předsíň",
+     "area": 17.2
+    },
+    {
+     "n": 7,
+     "name": "Balkon",
+     "area": 12.7
+    }
+   ],
+   "poly": [
+    [
+     75.5,
+     18
+    ],
+    [
+     86,
+     18
+    ],
+    [
+     87.5,
+     40
+    ],
+    [
+     71,
+     40
+    ],
+    [
+     71,
+     33
+    ],
+    [
+     75.5,
+     33
+    ]
+   ],
+   "pins": [
+    {
+     "room": "living",
+     "label": "Obývací pokoj s kuchyní",
+     "area": 25.9,
+     "x": 59,
+     "y": 33
+    },
+    {
+     "room": "bedroom",
+     "label": "Ložnice",
+     "area": 12.7,
+     "x": 68,
+     "y": 73
+    },
+    {
+     "room": "room",
+     "label": "Pokoj",
+     "area": 11.9,
+     "x": 64,
+     "y": 51
+    }
+   ],
+   "focus": [
+    80,
+    29
+   ],
+   "img": "flat-104",
+   "fly": "fly-floor-104",
+   "panel": "tl"
+  },
+  {
+   "id": 113,
+   "name": "Byt A 113",
+   "layout": "3+kk",
+   "area": 69.8,
+   "outdoor": 22.1,
+   "price": 11176797,
+   "orientation": [
+    "S",
+    "Z"
+   ],
+   "status": "available",
+   "rooms": [
+    {
+     "n": 1,
+     "name": "Obývací pokoj a kuchyňský kout",
+     "area": 27.1
+    },
+    {
+     "n": 2,
+     "name": "Pokoj",
+     "area": 13.6
+    },
+    {
+     "n": 3,
+     "name": "Pokoj",
+     "area": 12.6
+    },
+    {
+     "n": 4,
+     "name": "Komora",
+     "area": 4
+    },
+    {
+     "n": 5,
+     "name": "Koupelna",
+     "area": 5.1
+    },
+    {
+     "n": 6,
+     "name": "Toaleta",
+     "area": 2.1
+    },
+    {
+     "n": 7,
+     "name": "Předsíň",
+     "area": 5.3
+    },
+    {
+     "n": 8,
+     "name": "Balkon",
+     "area": 22.1
+    }
+   ],
+   "poly": [
+    [
+     14.5,
+     27
+    ],
+    [
+     30,
+     27
+    ],
+    [
+     30,
+     40
+    ],
+    [
+     24,
+     40
+    ],
+    [
+     24,
+     36
+    ],
+    [
+     14.5,
+     36
+    ]
+   ],
+   "pins": [
+    {
+     "room": "living",
+     "label": "Obývací pokoj s kuchyní",
+     "area": 27.1,
+     "x": 55,
+     "y": 40
+    },
+    {
+     "room": "bedroom",
+     "label": "Ložnice",
+     "area": 13.6,
+     "x": 38,
+     "y": 38
+    },
+    {
+     "room": "room",
+     "label": "Pokoj",
+     "area": 12.6,
+     "x": 74,
+     "y": 35
+    }
+   ],
+   "focus": [
+    22,
+    32
+   ],
+   "img": "flat-113",
+   "fly": "fly-floor-113",
+   "panel": "bl"
+  }
+ ]
+}
