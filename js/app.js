@@ -50,7 +50,9 @@ function clip(name) {
   return c;
 }
 async function play(name) {
-  const c = clip(name); if (!c.ready) return false;
+  const c = clip(name);
+  if (!c.ready && !c.failed) await Promise.race([c.p, wait(6000)]);   // klik dřív, než se klip stáhl: počkat na něj, ne přeskočit let
+  if (!c.ready) return false;
   const v = c.el; v.classList.remove('fade');
   const first = new Promise(r => v.requestVideoFrameCallback ? v.requestVideoFrameCallback(() => r()) : v.addEventListener('playing', r, { once: true }));
   const done = new Promise(r => { v.addEventListener('ended', r, { once: true }); setTimeout(r, (v.duration || 3) * 1000 + 1200); });
