@@ -177,7 +177,14 @@ addEventListener('keydown', e => { if (e.key !== 'Escape') return; if ($('#plan'
   $('#floorCard button').onclick = () => go('floor');
   const h = location.hash, f = D.flats.find(x => h === '#flat-' + x.id);
   state = f ? 'flat' : h === '#floor' ? 'floor' : 'facade'; flat = f || null;
+  // načítací obrazovka: před vstupem stáhnout vše, co je potřeba pro plynulý průchod (obrázky stavů, všechny lety, půdorysy)
+  const one = src => new Promise(r => { const i = new Image(); i.onload = i.onerror = r; i.src = src; });
+  const jobs = [img('facade', false), img('floor-8', false), clip('fly-facade-floor').p, clip('fly-facade-floor-rev').p];
+  for (const x of D.flats) jobs.push(img(x.img, false), clip(x.fly).p, clip(x.fly + '-rev').p, clip(`fly-flat-${x.id}-facade`).p, one(`${IMG}plan-${x.id}.webp`));
+  let n = 0; const L = $('#loader');
+  const tick = () => { const k = ++n / jobs.length; L.style.setProperty('--p', k); $('#loader span').textContent = Math.round(k * 100) + ' %'; };
+  await Promise.race([Promise.all(jobs.map(j => Promise.resolve(j).catch(() => {}).then(tick))), wait(45000)]);   // pojistka: po 45 s pustit dál s tím, co je
   await show(f ? f.img : state === 'floor' ? 'floor-8' : 'facade', true);
-  enter(); $('#loader').classList.add('off');
-  clip('fly-facade-floor'); clip('fly-facade-floor-rev'); img('floor-8', false);
+  enter(); await wait(250); L.classList.add('off');
+  for (const x of D.flats) for (const r of x.pins) new Image().src = `${IMG}room-${x.id}-${r.room}.webp`;    // místnosti až na pozadí
 })();
